@@ -1,0 +1,53 @@
+
+> taleb-task@0.0.0 dev
+> vite
+
+[33mYou are using Node.js 20.12.2. Vite requires Node.js version 20.19+ or 22.12+. Please upgrade your Node.js version.[39m
+file:///F:/Taleb%20Task/node_modules/rolldown/dist/shared/binding-Cf9ARhL0.mjs:507
+		if (loadErrors.length > 0) throw new Error("Cannot find native binding. npm has a bug related to optional dependencies (https://github.com/npm/cli/issues/4828). Please try `npm i` again after removing both package-lock.json and node_modules directory.", { cause: loadErrors.reduce((err, cur) => {
+		                                 ^
+
+Error: Cannot find native binding. npm has a bug related to optional dependencies (https://github.com/npm/cli/issues/4828). Please try `npm i` again after removing both package-lock.json and node_modules directory.
+    at file:///F:/Taleb%20Task/node_modules/rolldown/dist/shared/binding-Cf9ARhL0.mjs:507:36
+    at file:///F:/Taleb%20Task/node_modules/rolldown/dist/shared/binding-Cf9ARhL0.mjs:9:49
+    ... 2 lines matching cause stack trace ...
+    at async ModuleLoader.import (node:internal/modules/esm/loader:323:24)
+    at async CAC.<anonymous> (file:///F:/Taleb%20Task/node_modules/vite/dist/node/cli.js:707:27) {
+  [cause]: Error: Cannot find module '@rolldown/binding-win32-x64-msvc'
+  Require stack:
+  - F:\Taleb Task\node_modules\rolldown\dist\shared\binding-Cf9ARhL0.mjs
+      at Module._resolveFilename (node:internal/modules/cjs/loader:1143:15)
+      ... 2 lines matching cause stack trace ...
+      at require (node:internal/modules/helpers:179:18)
+      at requireNative (file:///F:/Taleb%20Task/node_modules/rolldown/dist/shared/binding-Cf9ARhL0.mjs:147:21)
+      at file:///F:/Taleb%20Task/node_modules/rolldown/dist/shared/binding-Cf9ARhL0.mjs:475:18
+      at file:///F:/Taleb%20Task/node_modules/rolldown/dist/shared/binding-Cf9ARhL0.mjs:9:49
+      at file:///F:/Taleb%20Task/node_modules/rolldown/dist/shared/parse-PDqEYZcA.mjs:3:46
+      at ModuleJob.run (node:internal/modules/esm/module_job:222:25)
+      at async ModuleLoader.import (node:internal/modules/esm/loader:323:24) {
+    code: 'MODULE_NOT_FOUND',
+    requireStack: [
+      'F:\\Taleb Task\\node_modules\\rolldown\\dist\\shared\\binding-Cf9ARhL0.mjs'
+    ],
+    cause: Error: Cannot find module './rolldown-binding.win32-x64-msvc.node'
+    Require stack:
+    - F:\Taleb Task\node_modules\rolldown\dist\shared\binding-Cf9ARhL0.mjs
+        at Module._resolveFilename (node:internal/modules/cjs/loader:1143:15)
+        at Module._load (node:internal/modules/cjs/loader:984:27)
+        at Module.require (node:internal/modules/cjs/loader:1231:19)
+        at require (node:internal/modules/helpers:179:18)
+        at requireNative (file:///F:/Taleb%20Task/node_modules/rolldown/dist/shared/binding-Cf9ARhL0.mjs:142:12)
+        at file:///F:/Taleb%20Task/node_modules/rolldown/dist/shared/binding-Cf9ARhL0.mjs:475:18
+        at file:///F:/Taleb%20Task/node_modules/rolldown/dist/shared/binding-Cf9ARhL0.mjs:9:49
+        at file:///F:/Taleb%20Task/node_modules/rolldown/dist/shared/parse-PDqEYZcA.mjs:3:46
+        at ModuleJob.run (node:internal/modules/esm/module_job:222:25)
+        at async ModuleLoader.import (node:internal/modules/esm/loader:323:24) {
+      code: 'MODULE_NOT_FOUND',
+      requireStack: [
+        'F:\\Taleb Task\\node_modules\\rolldown\\dist\\shared\\binding-Cf9ARhL0.mjs'
+      ]
+    }
+  }
+}
+
+Node.js v20.12.2
